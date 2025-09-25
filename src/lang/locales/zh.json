@@ -1,0 +1,91 @@
+{
+  "login": {
+    "title": "海洋智绘高质量发展成果统计系统",
+    "subtitle": "海洋技术与测绘学院",
+    "username": "账号",
+    "usernamePlaceholder": "请输入工号",
+    "password": "密码",
+    "passwordPlaceholder": "请输入密码",
+    "button": "登 录"
+  },
+  "common": {
+    "version": "版本"
+  },
+  "error": {
+    "title": "错误",
+    "empty": "账号和密码不能为空！"
+  },
+  "home": {
+    "systemTitle": "海洋智绘高质量发展成果统计系统",
+    "report": "申报成果",
+    "myScore": "我的积分",
+    "academicRule": "学科建设积分规则",
+    "teachingRule": "教学积分规则",
+    "researchRule": "科研积分规则",
+    "rankDept": "系级排行",
+    "rankTeam": "团队排行",
+    "rankUser": "个人排行"
+  },
+  "report": {
+    "title": "申报成果",
+    "chooseCategory": "选择类别",
+    "chooseLevel": "选择级别/分组",
+    "submit": "提交",
+    "categories": {
+      "competition": "学科竞赛",
+      "paper": "论文",
+      "grant": "基金项目"
+    },
+    "placeholders": {
+      "selectPrompt": "请选择三级选项"
+    },
+    "levels": {
+      "T": "T类",
+      "A": "A类",
+      "C": "C类",
+      "sci": "SCI",
+      "ei": "EI",
+      "core": "核心期刊",
+      "nsfc": "国家自然科学基金",
+      "prov": "省部级基金",
+      "school": "校级项目"
+    },
+    "fields": {
+      "eventName": "赛事名称",
+      "raceType": "赛别",
+      "awardLevel": "获奖等级",
+      "paperTitle": "论文题目",
+      "journal": "期刊名",
+      "partition": "分区",
+      "conference": "会议名",
+      "projectName": "项目名称",
+      "grantNo": "批准号",
+      "sponsor": "立项单位"
+    },
+    "options": {
+      "events": {
+        "tzb": "挑战杯",
+        "internetPlus": "互联网+",
+        "mcm": "数学建模",
+        "english": "英语竞赛"
+      },
+      "raceType": {
+        "national": "国赛",
+        "provincial": "省赛"
+      },
+      "awardLevel": {
+        "special": "特等奖",
+        "first": "一等奖",
+        "second": "二等奖",
+        "third": "三等奖",
+        "merit": "优胜奖"
+      },
+      "partition": {
+        "q1": "一区",
+        "q2": "二区",
+        "q3": "三区",
+        "q4": "四区"
+      }
+    }
+  }
+}
